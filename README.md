@@ -1,4 +1,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/SoroushKhajehpour/SoroushKhajehpour/main/profile-card.svg" width="100%" alt="Soroush Khajehpour"/>
+  <br/><br/>
+  <a href="https://soroushkhajehpour.com"><img src="https://img.shields.io/badge/Website-232428?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D&logoColor=white" alt="Website"/></a>
+  <a href="https://www.linkedin.com/in/soroush-khajehpour/"><img src="https://img.shields.io/badge/LinkedIn-232428?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NSAyMC40NWgtMy41NnYtNS41N2NbUkVEQUNURUQtUEFOXXY1LjY3SDkuMzVWOWgzLjQxdjEuNTZoLjA1Yy5bUkVEQUNURUQtUEFOXXY2LjI4ek01LjM0IDcuNDNhW1JFREFDVEVELVBBTl16TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://x.com/SoroushK_"><img src="https://img.shields.io/badge/X-232428?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+  <a href="mailto:s3khajehpour@uwaterloo.ca"><img src="https://img.shields.io/badge/Email-232428?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTYiIHJ4PSIyIi8%2BPHBhdGggZD0iTTIgNmwxMCA3IDEwLTciLz48L3N2Zz4%3D&logoColor=white" alt="Email"/></a>
 </div>
- 
